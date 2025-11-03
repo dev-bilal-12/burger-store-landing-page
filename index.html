@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <img src="https://i.pinimg.com/1200x/45/ea/2c/45ea2c14bcca0baa48a77f76d9f9641b.jpg" alt="Burger" height="450px"
+            width="100%">
+        <div class="forward">
+            <pre>></pre>
+        </div>
+        <div class="reverse">
+            <pre><</pre>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li>About us</li>
+            <li>Contact us</li>
+            <li>Menu</li>
+            <li>Deals</li>
+            <li>FAQs</li>
+        </ul>
+    </nav><br><br><br>
+<div class="search-wrapper">
+  <div class="input-group">
+    <input type="text" placeholder="Search any kind of Burger...">
+    <button class="go-btn">→</button>
+  </div>
+</div>
+
+
+    <section class="content">
+        <h1>Welcome to Our Restaurant</h1>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi, accusamus! Quidem, odit sint.
+            Doloremque corporis quos, autem officiis magni, impedit alias deleniti inventore unde provident.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi impedit ducimus temporibus labore,
+            asperiores nostrum illum perferendis, unde beatae minima adipisci molestias veniam.
+        </p>
+        <p>
+            Scroll down to test the sticky navbar — it will stay visible while scrolling. 🍔
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet quasi, rerum earum perspiciatis
+            expedita eos placeat fugiat minima iste quas. Deserunt ullam unde provident quidem.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Magni, mollitia.
+            Error molestias consectetur ab labore sint pariatur dolorum soluta.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet quasi, rerum earum perspiciatis
+            expedita eos placeat fugiat minima iste quas. Deserunt ullam unde provident quidem.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi, accusamus! Quidem, odit sint.
+            Doloremque corporis quos, autem officiis magni, impedit alias deleniti inventore unde provident.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi impedit ducimus temporibus labore,
+            asperiores nostrum illum perferendis, unde beatae minima adipisci molestias veniam.
+        </p>
+        <p>
+            Scroll down to test the sticky navbar — it will stay visible while scrolling. 🍔
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet quasi, rerum earum perspiciatis
+            expedita eos placeat fugiat minima iste quas. Deserunt ullam unde provident quidem.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Magni, mollitia.
+            Error molestias consectetur ab labore sint pariatur dolorum soluta.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet quasi, rerum earum perspiciatis
+            expedita eos placeat fugiat minima iste quas. Deserunt ullam unde provident quidem.
+        </p>
+    </section>
+  <button id="goTopBtn">↑</button>
+  <script>
+    const goTopBtn = document.getElementById("goTopBtn");
+
+    window.onscroll = function () {
+      if (document.documentElement.scrollTop > 150) {
+        goTopBtn.style.display = "block";
+      } else {
+        goTopBtn.style.display = "none";
+      }
+    };
+
+    goTopBtn.onclick = function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+
+
+</body>
+
+</html>
